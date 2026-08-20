@@ -5,14 +5,14 @@ import { skillsData } from '../data/portfolioData';
 export default function SkillsMatrix() {
   const [searchQuery, setSearchQuery] = useState('');
   const [activeCategory, setActiveCategory] = useState('all');
-
-  const categories = [
-    { id: 'all', label: 'All Skills' },
-    { id: 'backend', label: 'Backend & Frameworks' },
-    { id: 'languages', label: 'Languages' },
-    { id: 'databases', label: 'Databases' },
-    { id: 'coreCs', label: 'Core CS' }
-  ];
+const categories = [
+  { id: 'all', label: 'All Skills' },
+  { id: 'backend', label: 'Backend & Frameworks' },
+  { id: 'languages', label: 'Languages' },
+  { id: 'databases', label: 'Databases' },
+  { id: 'ai', label: 'AI & Systems' },
+  { id: 'coreCs', label: 'Core CS' }
+];
 
   const getFilteredSkills = () => {
     let items = [];

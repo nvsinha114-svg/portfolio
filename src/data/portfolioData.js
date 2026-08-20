@@ -8,13 +8,14 @@ export const personalInfo = {
   location: 'Ghaziabad / Dhanbad, India (Open to Remote & Relocation)',
   status: 'Open to Opportunities',
   statusDescription: 'Actively seeking SDE / Backend Developer roles & internships',
-  social: {
-    github: 'https://github.com/nvsinha114-svg',
-    linkedin: 'https://www.linkedin.com/in/nvsinha114/',
-    leetcode: 'https://leetcode.com/u/Nvsinha/',
-    email: 'mailto:nvsinha114@gmail.com',
-    phone: 'tel:+916362154932'
-  },
+social: {
+  github: 'https://github.com/nvsinha114-svg',
+  linkedin: 'https://www.linkedin.com/in/nvsinha114/',
+  leetcode: 'https://leetcode.com/u/Nvsinha/',
+  email: 'mailto:nvsinha114@gmail.com',
+  phone: 'tel:+916362154932',
+  portfolio: 'https://portfolio-mu-black-tdijl3sf92.vercel.app/'
+},
   stats: [
     { label: 'DSA Problems Solved', value: '150+', highlight: 'LeetCode Problem Solving' },
     { label: 'Production Systems', value: '2+', highlight: 'AI-Integrated Web Apps' },
@@ -141,9 +142,17 @@ export const skillsData = {
   backend: [
     { name: 'Spring Boot', level: 'Core Specialization', projects: ['Smart Receipt', 'Real Estate Marketplace', 'TechPotli'] },
     { name: 'Spring Security', level: 'Advanced', projects: ['JWT Auth', 'RBAC', 'WebSecurityConfig'] },
+    { name: 'Spring AI', level: 'Advanced', projects: ['Smart Receipt', 'AI Integration'] },
     { name: 'RESTful APIs', level: 'Advanced', projects: ['Microservices', 'Clean Architecture', 'CRUD Pipelines'] },
     { name: 'JWT & RBAC', level: 'Advanced', projects: ['Stateless Auth', 'HTTP-only Cookies', 'Role Guarding'] },
     { name: 'Spring Data JPA / Hibernate', level: 'Advanced', projects: ['ORM Mapping', 'Entity Relations', 'MySQL'] }
+  ],
+
+  ai: [
+    { name: 'Spring AI', level: 'Advanced', projects: ['Smart Receipt'] },
+    { name: 'OpenAI API', level: 'Proficient', projects: ['Smart Receipt'] },
+    { name: 'Google Gemini AI', level: 'Proficient', projects: ['Real Estate Marketplace'] },
+    { name: 'AI & LLM Integration', level: 'Proficient', projects: ['Smart Receipt', 'Real Estate Marketplace'] }
   ],
   databases: [
     { name: 'MySQL', level: 'Production Grade', projects: ['Real Estate Marketplace'] },
