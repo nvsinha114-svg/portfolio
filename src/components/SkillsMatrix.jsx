@@ -11,7 +11,6 @@ const categories = [
   { id: 'languages', label: 'Languages' },
   { id: 'databases', label: 'Databases' },
   { id: 'ai', label: 'AI & Systems' },
-  { id: 'coreCs', label: 'Core CS' }
 ];
 
   const getFilteredSkills = () => {

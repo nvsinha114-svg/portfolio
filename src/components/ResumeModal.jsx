@@ -216,15 +216,7 @@ export default function ResumeModal({ isOpen, onClose }) {
                 <strong className='text-white'>
                   Tools & Technologies:
                 </strong>{' '}
-                Git, GitHub, Docker, Linux, Maven, Postman, Vercel, Render
-              </div>
-
-              <div>
-                <strong className='text-white'>
-                  Core CS:
-                </strong>{' '}
-                Data Structures & Algorithms, OOP, DBMS, Computer Networks,
-                Operating Systems
+                Git, GitHub, Docker, Maven, Postman, Vercel, Render
               </div>
 
             </div>
