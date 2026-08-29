@@ -1,77 +1,76 @@
 export const personalInfo = {
   name: 'Navneet Sinha',
-  tagline: 'Backend & Full-Stack Engineer',
+  tagline: 'Backend Development & AI Integration',
   subheading: 'Java • Spring Boot • Spring AI • REST APIs • Databases',
-  bio: 'Engineering robust, scalable backend systems, microservices, and AI-integrated production architectures. Proficient in Java, Spring Boot, Spring Security, database schema modeling, and full-stack cloud deployments.',
+  bio: 'B.Tech student in Computer Science and Engineering, specializing in Java, Backend Development, and AI Integration, with hands-on experience in Spring Boot, Spring AI, REST APIs, AI/LLM Integration, Data Structures and Algorithms, OOP, DBMS, Computer Networks.',
   email: 'nvsinha114@gmail.com',
-  phone: '+91 6362154932',
-  location: 'Ghaziabad / Dhanbad, India (Open to Remote & Relocation)',
+  phone: '6362154932',
+  location: 'Ghaziabad, India / Dhanbad, India',
   status: 'Open to Opportunities',
-  statusDescription: 'Actively seeking SDE / Backend Developer roles & internships',
-social: {
-  github: 'https://github.com/nvsinha114-svg',
-  linkedin: 'https://www.linkedin.com/in/nvsinha114/',
-  leetcode: 'https://leetcode.com/u/Nvsinha/',
-  email: 'mailto:nvsinha114@gmail.com',
-  phone: 'tel:+916362154932',
-  portfolio: 'https://portfolio-mu-black-tdijl3sf92.vercel.app/'
-},
+  statusDescription: 'B.Tech CSE • Backend Development & AI Integration',
+  social: {
+    github: 'https://github.com/nvsinha114-svg',
+    linkedin: 'https://www.linkedin.com/in/nvsinha114/',
+    leetcode: 'https://leetcode.com/u/Nvsinha/',
+    email: 'mailto:nvsinha114@gmail.com',
+    phone: 'tel:+916362154932',
+    portfolio: 'https://portfolio-mu-black-tdijl3sf92.vercel.app/'
+  },
   stats: [
-    { label: 'DSA Problems Solved', value: '150+', highlight: 'LeetCode Problem Solving' },
-    { label: 'Production Systems', value: '2+', highlight: 'AI-Integrated Web Apps' },
-    { label: 'Internship Experience', value: '2026', highlight: 'TechPotli Backend' },
-    { label: 'Competitive Rank', value: '6000', highlight: 'COMEDK Top Percentile' }
+    { label: 'DSA Problems Solved', value: '350+', highlight: 'LeetCode, HackerRank & TUF' },
+    { label: 'Production Systems', value: '2', highlight: 'AI-Integrated Systems' },
+    { label: 'Internship Experience', value: '2026', highlight: 'TechPotli CRM Backend' },
+    { label: 'Competitive Rank', value: '6000', highlight: 'COMEDK / 300,000+ Candidates' }
   ]
 };
 
 export const engineeringFocus = [
   {
-    title: 'Backend Systems & Architecture',
-    desc: 'Designing clean layered architectures, resilient microservices, and high-throughput RESTful APIs with Spring Boot and Java.',
+    title: 'Java Backend Systems',
+    desc: 'Designing clean layered architectures, resilient services, and scalable RESTful APIs with Java and Spring Boot.',
     icon: 'Server'
   },
   {
-    title: 'Secure Authentication & RBAC',
-    desc: 'Implementing stateless JWT authentication, HTTP-only secure cookie pipelines, and granular Role-Based Access Control with Spring Security.',
+    title: 'Spring Security & JWT',
+    desc: 'Implementing stateless JWT authentication, secure filter chains, and granular authorization controls.',
     icon: 'ShieldCheck'
   },
   {
-    title: 'Database Design & Optimization',
-    desc: 'Modeling normalized relational schemas in MySQL/PostgreSQL, managing NoSQL document stores in MongoDB, and optimizing index queries.',
+    title: 'Relational & NoSQL Databases',
+    desc: 'Designing schemas, query operations, and data management with MySQL, PostgreSQL, and MongoDB.',
     icon: 'Database'
   },
   {
-    title: 'AI-Integrated Engineering',
-    desc: 'Embedding Spring AI, OpenAI, and Google Gemini into backend workflows with prompt engineering, structured DTO responses, and deterministic fallbacks.',
+    title: 'AI & LLM Integration',
+    desc: 'Integrating Spring AI, OpenAI API, and Google Gemini AI into backend systems for structured data processing and intelligence.',
     icon: 'Cpu'
   },
   {
-    title: 'REST APIs & Service Layer',
-    desc: 'Developing robust API contracts, request validation middleware, transactional integrity with Spring Data JPA, and comprehensive testing.',
+    title: 'REST APIs & Cloud Deployment',
+    desc: 'Developing robust REST APIs with validation and deploying cloud services with Railway, Render, and Vercel.',
     icon: 'Layers'
   },
   {
     title: 'Algorithmic Problem Solving',
-    desc: '150+ DSA problems solved on LeetCode with strong intuition in space-time complexity, dynamic programming, trees, and graph algorithms.',
+    desc: '350+ DSA problems solved across LeetCode, HackerRank, and TakeUForward with strong foundations in algorithms and data structures.',
     icon: 'Code2'
   }
 ];
 
 export const experienceData = [
   {
-    role: 'Backend Development Intern',
+    role: 'Software Engineer Intern',
     company: 'TechPotli',
     period: '2026',
     type: 'Internship',
     location: 'Remote',
-    description: 'Worked on enterprise backend development, designing scalable REST APIs and integrating NoSQL database layers.',
+    description: 'Contributed to TechPotli CRM backend development using Java, Spring Boot, PostgreSQL, Prisma, and REST APIs.',
     highlights: [
-      'Developed robust backend services using Java, Spring Boot, and RESTful API design principles.',
-      'Designed and integrated MongoDB database operations for storing, retrieving, and managing structured application data with high reliability.',
-      'Developed and rigorously tested REST APIs for backend functionality, request validation, and efficient data communication.',
-      'Collaborated on backend architecture, API contract testing using Postman, and dependency management via Maven.'
+      'Contributed to TechPotli CRM backend development using Java, Spring Boot, PostgreSQL, Prisma, and REST APIs.',
+      'Implemented attendance management with IP-based login validation and 2FA enforcement for secure employee access.',
+      'Designed and integrated PostgreSQL database operations using Prisma for efficient data management.'
     ],
-    techStack: ['Java', 'Spring Boot', 'REST APIs', 'MongoDB', 'Postman', 'Maven', 'Git']
+    techStack: ['Java', 'Spring Boot', 'PostgreSQL', 'Prisma', 'REST APIs']
   }
 ];
 
@@ -79,93 +78,101 @@ export const projectsData = [
   {
     id: 'smart-receipt',
     title: 'Smart Receipt – Receipt Scanner App',
-    subtitle: 'OCR & Spring AI Expense Engine',
+    subtitle: 'OCR & Spring AI Expense Categorization Engine',
     featured: true,
     category: 'Backend & AI System',
-    period: 'Production Project',
+    period: 'Live',
     liveUrl: null,
     githubUrl: 'https://github.com/nvsinha114-svg',
     summary: 'An OCR-based receipt processing backend using Spring Boot and MongoDB that parses receipt images, extracts structured financial data via Spring AI with OpenAI, and generates automated PDF audit reports.',
-    tags: ['Java', 'Spring Boot', 'Spring AI', 'OpenAI API', 'OCR', 'MongoDB', 'Spring Security', 'JWT', 'PDF Generation', 'Docker'],
-    problem: 'Manual expense tracking and receipt data entry is tedious, error-prone, and inefficient for finance teams and individual users.',
-    solution: 'Engineered an automated pipeline that ingests receipt images, runs OCR text extraction, passes unstructured tokens to Spring AI for intelligent categorization and JSON structuring, and generates downloadable PDF expense summaries.',
+    tags: ['Java', 'Spring Boot', 'Spring AI', 'OpenAI', 'OCR', 'MongoDB', 'JWT', 'OTP', 'PDF Generation', 'Docker'],
+    problem: 'Manual expense tracking and receipt data entry is tedious, error-prone, and inefficient for financial recordkeeping.',
+    solution: 'Engineered an automated pipeline with multi-pass OCR extraction, Spring AI with OpenAI for structured data extraction, JWT/OTP security, and automated PDF report generation.',
+    highlights: [
+      'Engineered a multi-pass OCR processing pipeline with image preprocessing, auto-rotation, upscaling, and contrast enhancement for reliable receipt extraction.',
+      'Integrated Spring AI with OpenAI for financial document understanding, receipt parsing, expense categorization, and structured data extraction.',
+      'Implemented JWT authentication and OTP-based email verification with BCrypt hashing, expiry, attempt limits, and resend rate limiting.',
+      'Developed automated PDF report generation and validated core workflows with 55 automated tests achieving zero failures.'
+    ],
     architecture: {
-      client: 'Multi-part Image Upload API / Postman / Web Client',
-      security: 'Spring Security Filter Chain with Stateless JWT Token Verification & RBAC',
-      processing: 'Asynchronous OCR Extraction Engine -> Spring AI Prompt Template Engine -> OpenAI LLM',
-      persistence: 'MongoDB NoSQL Document Store with indexing on UserID and Receipt Date',
-      reporting: 'Automated PDF Generation Engine producing audit-ready financial summaries'
+      client: 'Multi-part Image Upload API / Web Client',
+      security: 'JWT Authentication & OTP-based Email Verification (BCrypt Hashing & Rate Limiting)',
+      processing: 'Multi-Pass OCR Pipeline (Auto-rotation, Upscaling, Contrast) -> Spring AI with OpenAI',
+      persistence: 'MongoDB NoSQL Document Store with indexing on receipt date and user ID',
+      reporting: 'Automated PDF Report Generation validated with 55 automated tests'
     },
     keyDecisions: [
-      'Stateless JWT Authentication ensuring horizontal scalability without server-side session overhead.',
-      'Spring AI structured output converters to enforce strict JSON schemas on LLM extraction results.',
-      'Deterministic fallback heuristics ensuring receipt metadata is preserved even if external LLM rate limits trigger.',
-      'Optimized MongoDB document schema to accommodate variable vendor metadata without rigid schema migrations.'
+      'Multi-pass OCR processing pipeline with image preprocessing, auto-rotation, upscaling, and contrast enhancement for reliable receipt extraction.',
+      'Integrated Spring AI with OpenAI for financial document understanding, receipt parsing, expense categorization, and structured data extraction.',
+      'Implemented JWT authentication and OTP-based email verification with BCrypt hashing, expiry, attempt limits, and resend rate limiting.',
+      'Developed automated PDF report generation and validated core workflows with 55 automated tests achieving zero failures.'
     ]
   },
   {
     id: 'real-estate-marketplace',
     title: 'Real Estate Marketplace Web Application',
-    subtitle: 'Full-Stack Property Trading & AI Intelligence Platform',
+    subtitle: 'Full-Stack Property Platform & Gemini AI Integration',
     featured: true,
-    category: 'Full-Stack & Distributed Cloud',
-    period: 'Live Production App',
+    category: 'Full-Stack & Cloud System',
+    period: 'Live',
     liveUrl: 'https://realestate-ten-psi.vercel.app/',
     githubUrl: 'https://github.com/nvsinha114-svg/realestate',
-    summary: 'A full-stack real estate trading platform with multi-criteria property search, HTTP-only JWT authentication, multi-modal Gemini AI for automated listing descriptions, investment ROI calculations, and document verification.',
-    tags: ['Java', 'Spring Boot', 'React', 'Tailwind CSS', 'MySQL', 'Spring Security', 'JWT', 'Google Gemini AI', 'Cloudinary', 'Vercel', 'Render'],
-    problem: 'Traditional real estate platforms lack intelligent market analysis tools, automated listing enrichment, and responsive cross-device workflows.',
-    solution: 'Built a full-stack platform with Spring Boot REST API and React frontend, integrating Google Gemini AI to analyze deeds, compare properties, generate SEO-friendly descriptions, and compute deterministic ROI metrics.',
+    summary: 'A full-stack Real Estate Marketplace using Spring Boot, React, MySQL, JWT, and Spring Security, delivering secure and scalable RESTful APIs with Google Gemini AI integration.',
+    tags: ['Java', 'Spring Boot', 'React', 'MySQL', 'Spring Security', 'JWT', 'Google Gemini AI', 'Vercel', 'Render'],
+    problem: 'Traditional real estate platforms lack intelligent property analysis, automated description enrichment, and responsive search workflows.',
+    solution: 'Built a full-stack platform with Spring Boot REST API and React frontend, integrating Google Gemini AI for automated descriptions, investment analysis, comparison, and document analysis.',
+    highlights: [
+      'Engineered a full-stack Real Estate Marketplace using Spring Boot, React, MySQL, JWT, and Spring Security, delivering secure and scalable RESTful APIs.',
+      'Developed property listings, advanced search, filtering, sorting, pagination, and media uploads with secure JWT-based authentication and authorization.',
+      'Engineered Gemini AI capabilities for automated property descriptions, investment analysis, property comparison, document analysis, and conversational AI assistance.',
+      'Deployed the production application with React on Vercel and Spring Boot on Render, enabling reliable cloud-based access.'
+    ],
     architecture: {
-      frontend: 'React with Tailwind CSS, Vite, Responsive UI deployed on Vercel',
-      backend: 'Spring Boot 3 REST API deployed on Render with containerized runtime',
-      auth: 'Spring Security with secure HTTP-only JWT cookies preventing XSS token theft',
-      database: 'MySQL Relational Database with normalized tables, foreign keys, and pagination indices',
-      aiEngine: 'Dedicated AI Controller (/api/ai/**) connecting to Gemini AI with prompt guards & deterministic math validation'
+      frontend: 'React with responsive UI deployed on Vercel Edge',
+      backend: 'Spring Boot RESTful APIs deployed on Render with cloud-based access',
+      auth: 'Spring Security with secure JWT-based authentication and authorization',
+      database: 'MySQL Relational Database with normalized tables, filtering, sorting, and pagination indices',
+      aiEngine: 'Google Gemini AI for property descriptions, investment analysis, comparison, document analysis, and conversational AI'
     },
     keyDecisions: [
-      'Separation of deterministic math (rental yield, ROI, price/sqft computed in Java) from AI synthesis for zero mathematical hallucinations.',
-      'Secure HTTP-only cookies for JWT tokens mitigating client-side token leakage.',
-      'Server-side pagination and indexed multi-criteria filtering for instant property search results.',
-      'Robust fallback heuristics ensuring 100% application uptime even during API key quota exhaustion.'
+      'Engineered a full-stack Real Estate Marketplace using Spring Boot, React, MySQL, JWT, and Spring Security, delivering secure and scalable RESTful APIs.',
+      'Developed property listings, advanced search, filtering, sorting, pagination, and media uploads with secure JWT-based authentication and authorization.',
+      'Engineered Gemini AI capabilities for automated property descriptions, investment analysis, property comparison, document analysis, and conversational AI assistance.',
+      'Deployed the production application with React on Vercel and Spring Boot on Render, enabling reliable cloud-based access.'
     ]
   }
 ];
 
 export const skillsData = {
   languages: [
-    { name: 'Java', level: 'Core Specialization', projects: ['Smart Receipt', 'Real Estate Marketplace', 'TechPotli'] },
-    { name: 'Python', level: 'Proficient', projects: ['Automation', 'AI Experiments', 'Scripting'] },
+    { name: 'Java', level: 'Core Specialization', projects: ['Smart Receipt', 'Real Estate Marketplace', 'TechPotli CRM'] },
     { name: 'SQL', level: 'Advanced', projects: ['Real Estate Marketplace', 'MySQL / PostgreSQL'] },
-    { name: 'C', level: 'Academic Foundations', projects: ['System Concepts', 'Data Structures'] }
+    { name: 'C', level: 'Academic Foundations', projects: ['Data Structures & Algorithms'] }
   ],
   backend: [
-    { name: 'Spring Boot', level: 'Core Specialization', projects: ['Smart Receipt', 'Real Estate Marketplace', 'TechPotli'] },
-    { name: 'Spring Security', level: 'Advanced', projects: ['JWT Auth', 'RBAC', 'WebSecurityConfig'] },
-    { name: 'Spring AI', level: 'Advanced', projects: ['Smart Receipt', 'AI Integration'] },
-    { name: 'RESTful APIs', level: 'Advanced', projects: ['Microservices', 'Clean Architecture', 'CRUD Pipelines'] },
-    { name: 'JWT & RBAC', level: 'Advanced', projects: ['Stateless Auth', 'HTTP-only Cookies', 'Role Guarding'] },
-    { name: 'Spring Data JPA / Hibernate', level: 'Advanced', projects: ['ORM Mapping', 'Entity Relations', 'MySQL'] }
+    { name: 'Spring Boot', level: 'Core Specialization', projects: ['Smart Receipt', 'Real Estate Marketplace', 'TechPotli CRM'] },
+    { name: 'Spring Security', level: 'Advanced', projects: ['Real Estate Marketplace', 'Smart Receipt'] },
+    { name: 'REST APIs', level: 'Advanced', projects: ['TechPotli CRM', 'Real Estate Marketplace', 'Smart Receipt'] },
+    { name: 'JWT', level: 'Advanced', projects: ['Real Estate Marketplace', 'Smart Receipt'] }
   ],
-
   ai: [
     { name: 'Spring AI', level: 'Advanced', projects: ['Smart Receipt'] },
     { name: 'OpenAI API', level: 'Proficient', projects: ['Smart Receipt'] },
-    { name: 'Google Gemini AI', level: 'Proficient', projects: ['Real Estate Marketplace'] },
-    { name: 'AI & LLM Integration', level: 'Proficient', projects: ['Smart Receipt', 'Real Estate Marketplace'] }
+    { name: 'Google Gemini AI', level: 'Proficient', projects: ['Real Estate Marketplace'] }
   ],
   databases: [
+    { name: 'MongoDB', level: 'Production Grade', projects: ['Smart Receipt'] },
     { name: 'MySQL', level: 'Production Grade', projects: ['Real Estate Marketplace'] },
-    { name: 'PostgreSQL', level: 'Proficient', projects: ['Relational Modeling', 'ACID Transactions'] },
-    { name: 'MongoDB', level: 'Production Grade', projects: ['TechPotli', 'Smart Receipt App'] }
+    { name: 'PostgreSQL', level: 'Production Grade', projects: ['TechPotli CRM'] }
   ],
-  coreCs: [
-    { name: 'Data Structures & Algorithms', level: '150+ LeetCode Solved', projects: ['Time/Space Optimization'] },
-    { name: 'Object-Oriented Programming (OOP)', level: 'Core Mastery', projects: ['SOLID Principles', 'Design Patterns'] },
-    { name: 'Database Management Systems (DBMS)', level: 'Advanced', projects: ['Normalization', 'Indexing', 'Transactions'] },
-    { name: 'Computer Networks', level: 'Strong Foundation', projects: ['TCP/IP', 'HTTP/HTTPS', 'REST', 'WebSockets'] },
-    { name: 'Operating Systems', level: 'Strong Foundation', projects: ['Process Management', 'Memory', 'Concurrency'] },
-    { name: 'System Design Fundamentals', level: 'Applied', projects: ['Layered Architecture', 'Stateless APIs', 'Caching'] }
+  tools: [
+    { name: 'Git', level: 'Proficient', projects: ['Version Control'] },
+    { name: 'GitHub', level: 'Proficient', projects: ['Source Code Management'] },
+    { name: 'Docker', level: 'Proficient', projects: ['Containerization'] }
+  ],
+  cloud: [
+    { name: 'Railway', level: 'Proficient', projects: ['Cloud Backend Hosting'] },
+    { name: 'MongoDB Atlas', level: 'Proficient', projects: ['Cloud Database Hosting'] }
   ]
 };
 
@@ -188,38 +195,38 @@ export const educationData = [
     period: '2023 – 2027',
     location: 'Ghaziabad, India',
     score: 'CGPA: 7.9',
-    details: 'Coursework in Data Structures, Algorithms, DBMS, OOP, Operating Systems, Computer Networks, and Software Engineering.'
+    details: 'Specializing in Java, Backend Development, and AI Integration with coursework in Data Structures and Algorithms, OOP, DBMS, and Computer Networks.'
   },
   {
     institution: 'ISL Jharia',
-    degree: 'Intermediate Senior Secondary Education',
+    degree: 'Intermediate Education',
     period: '2020 – 2021',
     location: 'Dhanbad, India',
     score: '86%',
-    details: 'Physics, Chemistry, and Mathematics curriculum with distinguished academic standing.'
+    details: 'Completed Intermediate Education curriculum with 86% marks.'
   }
 ];
 
 export const achievementsData = [
   {
-    title: '200+ LeetCode DSA Problems Solved',
+    title: 'Solved 350+ Data Structures and Algorithms problems across LeetCode, HackerRank, and TakeUForward.',
     category: 'Competitive Programming & DSA',
-    desc: 'Demonstrated consistent problem-solving proficiency across fundamental data structures, graph traversals, and dynamic programming.',
-    badge: '200+ Problems',
+    desc: 'Demonstrated problem-solving proficiency across fundamental data structures, graph algorithms, and dynamic programming.',
+    badge: '350+ Problems',
     link: 'https://leetcode.com/u/Nvsinha/'
   },
   {
-    title: 'Rank 6000 in COMEDK Examination',
+    title: 'Secured a 6000 rank in COMEDK among 300,000+ candidates, reflecting strong competitive aptitude.',
     category: 'Competitive Entrance Examination',
-    desc: 'Secured rank within top percentile among tens of thousands of engineering aspirants across India.',
-    badge: 'Top Percentile',
+    desc: 'Secured a 6000 rank in COMEDK among 300,000+ candidates, reflecting strong competitive aptitude.',
+    badge: 'Rank 6000 / 300k+',
     link: null
   },
   {
-    title: 'Appeared at SSB Conference Stage',
-    category: 'Leadership & Psychological Evaluation',
-    desc: 'Qualified multi-day rigorous assessment battery testing leadership, decision-making under pressure, teamwork, and psychological endurance.',
-    badge: 'Defense Selection Board',
+    title: 'Advanced to the SSB Conference Stage, demonstrating strong leadership, communication, and problem-solving skills.',
+    category: 'Leadership & Evaluation',
+    desc: 'Advanced to the SSB Conference Stage, demonstrating strong leadership, communication, and problem-solving skills.',
+    badge: 'SSB Conference',
     link: null
   }
 ];

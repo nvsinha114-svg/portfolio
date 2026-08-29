@@ -5,7 +5,6 @@ import {
   personalInfo,
   experienceData,
   projectsData,
-  skillsData,
   educationData,
   achievementsData
 } from '../data/portfolioData';
@@ -130,11 +129,7 @@ export default function ResumeModal({ isOpen, onClose }) {
             </h2>
 
             <p className='text-xs sm:text-sm text-gray-300 leading-relaxed'>
-              B.Tech student in Computer Science and Engineering, specializing
-              in Java, Backend Development, and AI Integration, with hands-on
-              experience in Spring Boot, Spring AI, REST APIs, AI/LLM
-              Integration, Data Structures and Algorithms, OOP, DBMS, and
-              Computer Networks.
+              B.Tech student in Computer Science and Engineering, specializing in Java, Backend Development, and AI Integration, with hands-on experience in Spring Boot, Spring AI, REST APIs, AI/LLM Integration, Data Structures and Algorithms, OOP, DBMS, Computer Networks.
             </p>
           </div>
 
@@ -149,7 +144,7 @@ export default function ResumeModal({ isOpen, onClose }) {
 
                 <div className='flex justify-between items-baseline text-xs sm:text-sm'>
                   <span className='font-bold text-white'>
-                    {exp.company}
+                    {exp.company} <span className='font-normal text-gray-400'>| {exp.role}</span>
                   </span>
 
                   <span className='font-mono text-gray-400'>
@@ -157,11 +152,7 @@ export default function ResumeModal({ isOpen, onClose }) {
                   </span>
                 </div>
 
-                <div className='text-xs italic text-gray-300'>
-                  {exp.role}
-                </div>
-
-                <ul className='list-disc list-inside text-xs text-gray-400 space-y-1 pt-1'>
+                <ul className='list-disc list-inside text-xs text-gray-300 space-y-1 pt-1'>
                   {exp.highlights.map((h, hIdx) => (
                     <li
                       key={hIdx}
@@ -182,43 +173,25 @@ export default function ResumeModal({ isOpen, onClose }) {
               Skills
             </h2>
 
-            <div className='text-xs space-y-1 text-gray-300'>
-
+            <div className='grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-1.5 text-xs text-gray-300'>
               <div>
-                <strong className='text-white'>
-                  Programming Languages:
-                </strong>{' '}
-                Java, Python, SQL, C
+                <strong className='text-white'>Languages:</strong> Java, SQL, C
               </div>
-
               <div>
-                <strong className='text-white'>
-                  Backend Development:
-                </strong>{' '}
-                Spring Boot, Spring Security, Spring AI, REST APIs, JWT, RBAC
+                <strong className='text-white'>Backend:</strong> Spring Boot, Spring Security, REST APIs, JWT
               </div>
-
               <div>
-                <strong className='text-white'>
-                  AI & LLM:
-                </strong>{' '}
-                Spring AI, OpenAI API, Google Gemini AI, AI/LLM Integration
+                <strong className='text-white'>AI & LLM:</strong> Spring AI, OpenAI API, Google Gemini AI
               </div>
-
               <div>
-                <strong className='text-white'>
-                  Databases:
-                </strong>{' '}
-                MongoDB, MySQL, PostgreSQL
+                <strong className='text-white'>Databases:</strong> MongoDB, MySQL, PostgreSQL
               </div>
-
               <div>
-                <strong className='text-white'>
-                  Tools & Technologies:
-                </strong>{' '}
-                Git, GitHub, Docker, Maven, Postman, Vercel, Render
+                <strong className='text-white'>Tools:</strong> Git, GitHub, Docker
               </div>
-
+              <div>
+                <strong className='text-white'>Cloud:</strong> Railway, MongoDB Atlas
+              </div>
             </div>
           </div>
 
@@ -240,21 +213,16 @@ export default function ResumeModal({ isOpen, onClose }) {
                   </span>
 
                   <span className='font-mono text-xs text-emerald-400 font-semibold'>
-                    Live / Production
+                    Live
                   </span>
                 </div>
 
-                <ul className='list-disc list-inside text-xs text-gray-400 space-y-1 pt-1'>
-                  <li>
-                    {p.summary}
-                  </li>
-
-                  <li>
-                    Architecture highlights:{' '}
-                    {p.architecture.security || p.architecture.auth}
-                    {' | '}
-                    {p.architecture.processing || p.architecture.aiEngine}
-                  </li>
+                <ul className='list-disc list-inside text-xs text-gray-300 space-y-1 pt-1'>
+                  {p.highlights.map((h, hIdx) => (
+                    <li key={hIdx} className='leading-relaxed'>
+                      {h}
+                    </li>
+                  ))}
                 </ul>
 
               </div>
@@ -278,13 +246,14 @@ export default function ResumeModal({ isOpen, onClose }) {
                     {ed.institution}
                   </div>
 
-                  <div className='text-gray-400'>
+                  <div className='text-gray-300'>
                     {ed.degree}, {ed.score}
                   </div>
                 </div>
 
-                <div className='font-mono text-gray-400'>
-                  {ed.period}
+                <div className='text-right'>
+                  <div className='text-gray-400'>{ed.location}</div>
+                  <div className='font-mono text-gray-400'>{ed.period}</div>
                 </div>
 
               </div>
@@ -299,8 +268,8 @@ export default function ResumeModal({ isOpen, onClose }) {
 
             <ul className='list-disc list-inside text-xs text-gray-300 space-y-1'>
               {achievementsData.map((ach, aIdx) => (
-                <li key={aIdx}>
-                  {ach.title} ({ach.category})
+                <li key={aIdx} className='leading-relaxed'>
+                  {ach.title}
                 </li>
               ))}
             </ul>

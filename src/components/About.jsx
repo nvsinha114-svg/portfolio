@@ -1,6 +1,6 @@
 import React from 'react';
 import { Server, ShieldCheck, Database, Cpu, Layers, Code2 } from 'lucide-react';
-import { personalInfo, engineeringFocus } from '../data/portfolioData';
+import { engineeringFocus } from '../data/portfolioData';
 
 export default function About() {
   const iconMap = {
@@ -20,10 +20,10 @@ export default function About() {
             <span>// 01. Profile & Focus</span>
           </div>
           <h2 className='text-3xl sm:text-4xl font-extrabold text-white tracking-tight'>
-            Engineering Rigorous Backend Systems
+            B.Tech CSE • Backend & AI Integration
           </h2>
           <p className='text-gray-400 text-base sm:text-lg mt-3 leading-relaxed'>
-            I am a Computer Science & Engineering student at IMS Engineering College with a strong focus on core backend engineering, distributed API architectures, database performance, and production AI integration.
+            B.Tech student in Computer Science and Engineering at IMS Engineering College, specializing in Java, Backend Development, and AI Integration, with hands-on experience in Spring Boot, Spring AI, REST APIs, AI/LLM Integration, Data Structures and Algorithms, OOP, DBMS, Computer Networks.
           </p>
         </div>
 
@@ -32,40 +32,47 @@ export default function About() {
             <div className='p-6 rounded-xl bg-[#12171E] border border-[#232C3A] space-y-4'>
               <h3 className='text-lg font-bold text-white flex items-center gap-2'>
                 <span className='w-2 h-2 rounded-full bg-red-500' />
-                Technical Identity
+                Engineering Profile
               </h3>
               <p className='text-sm text-gray-300 leading-relaxed'>
-                Rather than treating backend merely as simple CRUD wrappers, I emphasize structured design patterns, stateless security pipelines, relational/document database optimization, and resilient third-party AI orchestrations.
+                Focusing on clean layered architectures, stateless security pipelines, relational and document database optimization, and intelligent AI orchestration with Spring AI.
               </p>
               <div className='pt-2 border-t border-[#232C3A] space-y-2 text-xs font-mono text-gray-400'>
                 <div className='flex items-center justify-between'>
-                  <span className='text-gray-500'>Degree:</span>
-                  <span className='text-gray-200'>B.Tech Computer Science & Eng.</span>
+                  <span className='text-gray-500'>Education:</span>
+                  <span className='text-gray-200'>B.Tech CSE, CGPA: 7.9</span>
                 </div>
                 <div className='flex items-center justify-between'>
-                  <span className='text-gray-500'>Core Stack:</span>
-                  <span className='text-red-400'>Java / Spring Boot / MySQL</span>
+                  <span className='text-gray-500'>Core Backend:</span>
+                  <span className='text-red-400'>Java • Spring Boot • REST APIs</span>
                 </div>
                 <div className='flex items-center justify-between'>
-                  <span className='text-gray-500'>Security Model:</span>
-                  <span className='text-gray-200'>JWT + HTTP-Only Cookies + RBAC</span>
+                  <span className='text-gray-500'>Security & Auth:</span>
+                  <span className='text-gray-200'>Spring Security • JWT • 2FA</span>
                 </div>
                 <div className='flex items-center justify-between'>
-                  <span className='text-gray-500'>DSA Foundation:</span>
-                  <span className='text-emerald-400'>150+ LeetCode Solved</span>
+                  <span className='text-gray-500'>AI & LLM:</span>
+                  <span className='text-purple-400'>Spring AI • OpenAI • Gemini AI</span>
+                </div>
+                <div className='flex items-center justify-between'>
+                  <span className='text-gray-500'>DSA Record:</span>
+                  <span className='text-emerald-400'>350+ Problems Solved</span>
                 </div>
               </div>
             </div>
 
             <div className='p-5 rounded-xl bg-[#12171E] border border-[#232C3A] flex flex-wrap gap-2'>
               {[
-                'Spring Boot 3',
+                'Java',
+                'Spring Boot',
                 'Spring Security',
                 'Spring AI',
-                'RESTful APIs',
-                'MySQL & MongoDB',
-                'JWT Authentication',
-                '150+ LeetCode DSA'
+                'REST APIs',
+                'JWT',
+                'MySQL & PostgreSQL',
+                'MongoDB',
+                'Docker',
+                '350+ DSA Solved'
               ].map((badge) => (
                 <span
                   key={badge}

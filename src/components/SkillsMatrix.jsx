@@ -5,24 +5,27 @@ import { skillsData } from '../data/portfolioData';
 export default function SkillsMatrix() {
   const [searchQuery, setSearchQuery] = useState('');
   const [activeCategory, setActiveCategory] = useState('all');
-const categories = [
-  { id: 'all', label: 'All Skills' },
-  { id: 'backend', label: 'Backend & Frameworks' },
-  { id: 'languages', label: 'Languages' },
-  { id: 'databases', label: 'Databases' },
-  { id: 'ai', label: 'AI & Systems' },
-];
+
+  const categories = [
+    { id: 'all', label: 'All Skills' },
+    { id: 'languages', label: 'Languages' },
+    { id: 'backend', label: 'Backend' },
+    { id: 'ai', label: 'AI & LLM' },
+    { id: 'databases', label: 'Databases' },
+    { id: 'tools', label: 'Tools' },
+    { id: 'cloud', label: 'Cloud' }
+  ];
 
   const getFilteredSkills = () => {
     let items = [];
     if (activeCategory === 'all') {
-      Object.keys(skillsData).forEach(catKey => {
-        skillsData[catKey].forEach(skill => {
+      Object.keys(skillsData).forEach((catKey) => {
+        skillsData[catKey].forEach((skill) => {
           items.push({ ...skill, category: catKey });
         });
       });
     } else {
-      (skillsData[activeCategory] || []).forEach(skill => {
+      (skillsData[activeCategory] || []).forEach((skill) => {
         items.push({ ...skill, category: activeCategory });
       });
     }
@@ -30,10 +33,11 @@ const categories = [
     if (!searchQuery.trim()) return items;
 
     const q = searchQuery.toLowerCase();
-    return items.filter(s => 
-      s.name.toLowerCase().includes(q) || 
-      s.level.toLowerCase().includes(q) ||
-      (s.projects && s.projects.some(p => p.toLowerCase().includes(q)))
+    return items.filter(
+      (s) =>
+        s.name.toLowerCase().includes(q) ||
+        s.level.toLowerCase().includes(q) ||
+        (s.projects && s.projects.some((p) => p.toLowerCase().includes(q)))
     );
   };
 
@@ -47,10 +51,10 @@ const categories = [
             <span>// 06. Technical Arsenal</span>
           </div>
           <h2 className='text-3xl sm:text-4xl font-extrabold text-white tracking-tight'>
-            Comprehensive Skills Matrix
+            Skills & Competencies
           </h2>
           <p className='text-gray-400 text-sm sm:text-base mt-2'>
-            Clear proficiency categorization, real technology tags, and concrete application contexts. No superficial percentage bars.
+            Directly mapped to verified backend and full-stack implementations across Java, Spring Boot, Spring AI, databases, and cloud infrastructure.
           </p>
         </div>
 
@@ -77,7 +81,7 @@ const categories = [
               type='text'
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              placeholder='Search skills or projects...'
+              placeholder='Search skills or applications...'
               className='w-full pl-9 pr-4 py-2 bg-[#12171E] border border-[#232C3A] rounded-lg text-xs font-mono text-white placeholder:text-gray-600 focus:outline-none focus:border-red-500/50'
             />
           </div>
